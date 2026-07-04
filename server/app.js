@@ -42,3 +42,5 @@ mongoose.connection.on("connected", () => {
 mongoose.connection.on("error", (error) => {
     console.error("Error connecting to MongoDB:", error);
 });
+
+export default app;
