@@ -15,7 +15,7 @@ function StoryForm({ selectedId, setSelectedId }) {
   const [form] = Form.useForm();
 
   const user = JSON.parse(localStorage.getItem("profile"));
-  const username = user?.result?.username;
+
 
   const onSubmit = (formValues) => {
     selectedId ?
