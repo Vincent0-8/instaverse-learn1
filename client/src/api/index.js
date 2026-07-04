@@ -1,7 +1,7 @@
 import axios from "axios";
 
 //create axios instance with a base url, it's like a base url to all the api calls
-const api = axios.create({ baseURL: "http://localhost:5001" });
+const api = axios.create({ baseURL: "https://instaverse-learn1.vercel.app" });
 
 // This is to send the token to the backend for every api call
 api.interceptors.request.use((req) => {
